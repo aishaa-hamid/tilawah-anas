@@ -58,19 +58,43 @@
       "id": 10,
       "surah": "Surah Kahf",
       "surah_ar": "سورة الكهف",
-      "audio_url": ""
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/018.MP3"
     },
     {
       "id": 11,
       "surah": "Surah Maryam",
       "surah_ar": "سورة مريم",
-      "audio_url": ""
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/019.MP3"
     },
     {
       "id": 12,
       "surah": "Surah Al Hajj",
       "surah_ar": "سورة الحج",
-      "audio_url": ""
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/022.mp3"
+    },
+    {
+      "id": 13,
+      "surah": "Surah Al Mu'minun",
+      "surah_ar": "سورة المؤمنون",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/023.mp3"
+    },
+    {
+      "id": 14,
+      "surah": "Surah An Nur",
+      "surah_ar": "سورة النور",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/024.MP3"
+    },
+    {
+      "id": 15,
+      "surah": "Surah Al Furqan",
+      "surah_ar": "سورة الفرقان",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/025.MP3"
+    },
+    {
+      "id": 16,
+      "surah": "Surah Ash Shu'ara",
+      "surah_ar": "سورة الشعراء",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/026.MP3"
     }
   ],
   "1447": [
