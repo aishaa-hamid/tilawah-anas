@@ -355,19 +355,38 @@ hr {
 }
 
 /* MONTH HEADERS */
-.month-section {
-  margin-top: 20px;
-  margin-bottom: 20px;
+.month-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  padding: 15px 0 10px 0;
+  transition: opacity 0.2s ease;
+}
+
+.month-header-row:hover {
+  opacity: 0.8;
 }
 
 .month-header {
   text-align: left;
   color: var(--color-text);
-  margin-bottom: 10px;
+  margin: 0;
+  font-size: 1.5rem;
 }
 
 [dir="rtl"] .month-header {
   text-align: right;
+}
+
+.accordion-icon {
+  color: var(--color-text); 
+  font-size: 18px;
+  transition: transform 0.3s ease; 
+}
+
+.month-accordion.is-open .accordion-icon {
+  transform: rotate(180deg);
 }
 
 .month-divider {
@@ -375,7 +394,16 @@ hr {
   height: 1px;
   background-color: var(--color-secondary);
   width: 100%;
-  margin: 0; 
+  margin: 0 0 15px 0; 
+}
+
+.accordion-content {
+  display: none;
+}
+
+.month-accordion.is-open .accordion-content {
+  display: block;
+  padding-bottom: 20px;
 }
 
 /* RECORDINGS */

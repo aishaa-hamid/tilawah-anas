@@ -36,14 +36,34 @@ function renderKhutbahs(yearData, year) {
       ? year.replace(/\d/g, (d) => "٠١٢٣٤٥٦٧٨٩"[d])
       : year;
 
-    // Month Header & Line
-    const monthHeader = document.createElement("div");
-    monthHeader.className = "month-section";
-    monthHeader.innerHTML = `
+    // CREATE THE ACCORDION WRAPPER
+    const accordionWrapper = document.createElement("div");
+    accordionWrapper.className = "month-accordion";
+
+    // CREATE THE CLICKABLE HEADER ROW
+    const headerRow = document.createElement("div");
+    headerRow.className = "month-header-row";
+    headerRow.innerHTML = `
       <h2 class="month-header">${displayMonth} ${displayYear}</h2> 
-      <hr class="month-divider">
+      <i class="fa-solid fa-chevron-down accordion-icon"></i>
     `;
-    khutbahList.appendChild(monthHeader);
+    
+    // ADD CLICK EVENT TO TOGGLE
+    headerRow.addEventListener("click", () => {
+      accordionWrapper.classList.toggle("is-open");
+    });
+
+    // Append header to wrapper
+    accordionWrapper.appendChild(headerRow);
+
+    // CREATE THE DIVIDER LINE (HR)
+    const divider = document.createElement("hr");
+    divider.className = "month-divider";
+    accordionWrapper.appendChild(divider);
+
+    // CREATE THE CONTENT WRAPPER
+    const accordionContent = document.createElement("div");
+    accordionContent.className = "accordion-content";
 
     // The Grid for this month
     const monthGrid = document.createElement("div");
@@ -97,8 +117,18 @@ function renderKhutbahs(yearData, year) {
       });
     });
 
-    // Add the grid to the page
-    khutbahList.appendChild(monthGrid);
+    // Append grid to content wrapper
+    accordionContent.appendChild(monthGrid);
+    
+    // Append content wrapper to accordion wrapper
+    accordionWrapper.appendChild(accordionContent);
+
+    if (month === "January") {
+      accordionWrapper.classList.add("is-open");
+    }
+
+    // Append the whole accordion to the page
+    khutbahList.appendChild(accordionWrapper);
   }
 }
 
@@ -146,8 +176,8 @@ document.addEventListener("languageChanged", () => {
 
   // Re-fetch or re-render (we need the data again)
   fetch("../data/jumuah.json")
-    .then((res) => res.json())
-    .then((data) => {
-      renderKhutbahs(data[currentYear], currentYear);
-    });
+  .then((res) => res.json())
+  .then((data) => {
+    renderKhutbahs(data[currentYear], currentYear);
+  });
 });
