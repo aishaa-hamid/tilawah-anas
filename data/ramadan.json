@@ -56,7 +56,7 @@
     },
     {
       "id": 10,
-      "surah": "Surah Kahf",
+      "surah": "Surah Al Kahf",
       "surah_ar": "سورة الكهف",
       "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/018.MP3"
     },
@@ -95,6 +95,534 @@
       "surah": "Surah Ash Shu'ara",
       "surah_ar": "سورة الشعراء",
       "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/026.MP3"
+    },
+    {
+      "id": 17,
+      "surah": "Surah An Naml",
+      "surah_ar": "سورة النمل",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/027.MP3"
+    },
+    {
+      "id": 18,
+      "surah": "Surah Al Qasas",
+      "surah_ar": "سورة القصص",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/028.MP3"
+    },
+    {
+      "id": 19,
+      "surah": "Surah Al Ankabut",
+      "surah_ar": "سورة العنكبوت",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/029.MP3"
+    },
+    {
+      "id": 20,
+      "surah": "Surah Ar Rum",
+      "surah_ar": "سورة الروم",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/030.MP3"
+    },
+    {
+      "id": 21,
+      "surah": "Surah Luqman",
+      "surah_ar": "سورة لقمان",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/031.MP3"
+    },
+    {
+      "id": 22,
+      "surah": "Surah As Sajdah",
+      "surah_ar": "سورة السجدة",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/032.MP3"
+    },
+    {
+      "id": 23,
+      "surah": "Surah Al Ahzab",
+      "surah_ar": "سورة الأحزاب",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/033.MP3"
+    },
+    {
+      "id": 24,
+      "surah": "Surah Saba",
+      "surah_ar": "سورة سبأ",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/034.MP3"
+    },
+    {
+      "id": 25,
+      "surah": "Surah Fatir",
+      "surah_ar": "سورة فاطر",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/035.MP3"
+    },
+    {
+      "id": 26,
+      "surah": "Surah Yasin",
+      "surah_ar": "سورة يس",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/036.MP3"
+    },
+    {
+      "id": 27,
+      "surah": "Surah As Saffat",
+      "surah_ar": "سورة الصافات",
+      "audio_url": ""
+    },
+    {
+      "id": 28,
+      "surah": "Surah Sad",
+      "surah_ar": "سورة ص",
+      "audio_url": ""
+    },
+    {
+      "id": 29,
+      "surah": "Surah Az Zumar",
+      "surah_ar": "سورة الزمر",
+      "audio_url": ""
+    },
+    {
+      "id": 30,
+      "surah": "Surah Ghafir",
+      "surah_ar": "سورة غافر",
+      "audio_url": ""
+    },
+    {
+      "id": 31,
+      "surah": "Surah Fussilat",
+      "surah_ar": "سورة فصلت",
+      "audio_url": ""
+    },
+    {
+      "id": 32,
+      "surah": "Surah Ash Shura",
+      "surah_ar": "سورة الشورى",
+      "audio_url": ""
+    },
+    {
+      "id": 33,
+      "surah": "Surah Az Zukhruf",
+      "surah_ar": "سورة الزخرف",
+      "audio_url": ""
+    },
+    {
+      "id": 34,
+      "surah": "Surah Ad Dukhan",
+      "surah_ar": "سورة الدخان",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/044.MP3"
+    },
+    {
+      "id": 35,
+      "surah": "Surah Al Jathiyah",
+      "surah_ar": "سورة الجاثية",
+      "audio_url": ""
+    },
+    {
+      "id": 36,
+      "surah": "Surah Al Ahqaf",
+      "surah_ar": "سورة الأحقاف",
+      "audio_url": ""
+    },
+    {
+      "id": 37,
+      "surah": "Surah Muhammad",
+      "surah_ar": "سورة محمد",
+      "audio_url": ""
+    },
+    {
+      "id": 38,
+      "surah": "Surah Al Fath",
+      "surah_ar": "سورة الفتح",
+      "audio_url": ""
+    },
+    {
+      "id": 39,
+      "surah": "Surah Al Hujurat",
+      "surah_ar": "سورة الحجرات",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/049.MP3"
+    },
+    {
+      "id": 40,
+      "surah": "Surah Qaf",
+      "surah_ar": "سورة ق",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/050.MP3"
+    },
+    {
+      "id": 41,
+      "surah": "Surah Adh Dhariyat",
+      "surah_ar": "سورة الذاريات",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/051.MP3"
+    },
+    {
+      "id": 42,
+      "surah": "Surah At Tur",
+      "surah_ar": "سورة الطور",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/052.MP3"
+    },
+    {
+      "id": 43,
+      "surah": "Surah An Najm",
+      "surah_ar": "سورة النجم",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/053.MP3"
+    },
+    {
+      "id": 44,
+      "surah": "Surah Al Qamar",
+      "surah_ar": "سورة القمر",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/054.MP3"
+    },
+    {
+      "id": 45,
+      "surah": "Surah Ar Rahman",
+      "surah_ar": "سورة الرحمن",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/055.MP3"
+    },
+    {
+      "id": 46,
+      "surah": "Surah Al Waqi'ah",
+      "surah_ar": "سورة الواقعة",
+      "audio_url": "https://archive.org/download/anas-alemadi-ramadan-1446_202611/056.MP3"
+    },
+    {
+      "id": 47,
+      "surah": "Surah Al Hadid",
+      "surah_ar": "سورة الحديد",
+      "audio_url": ""
+    },
+    {
+      "id": 48,
+      "surah": "Surah Al Mujadilah",
+      "surah_ar": "سورة المجادلة",
+      "audio_url": ""
+    },
+    {
+      "id": 49,
+      "surah": "Surah Al Hashr",
+      "surah_ar": "سورة الحشر",
+      "audio_url": ""
+    },
+    {
+      "id": 50,
+      "surah": "Surah Al Mumtahanah",
+      "surah_ar": "سورة الممتحنة",
+      "audio_url": ""
+    },
+    {
+      "id": 51,
+      "surah": "Surah As Saff",
+      "surah_ar": "سورة الصف",
+      "audio_url": ""
+    },
+    {
+      "id": 52,
+      "surah": "Surah Al Jumu'ah",
+      "surah_ar": "سورة الجمعة",
+      "audio_url": ""
+    },
+    {
+      "id": 53,
+      "surah": "Surah Al Munafiqun",
+      "surah_ar": "سورة المنافقون",
+      "audio_url": ""
+    },
+    {
+      "id": 54,
+      "surah": "Surah At Taghabun",
+      "surah_ar": "سورة التغابن",
+      "audio_url": ""
+    },
+    {
+      "id": 55,
+      "surah": "Surah At Talaq",
+      "surah_ar": "سورة الطلاق",
+      "audio_url": ""
+    },
+    {
+      "id": 56,
+      "surah": "Surah At Tahrim",
+      "surah_ar": "سورة التحريم",
+      "audio_url": ""
+    },
+    {
+      "id": 57,
+      "surah": "Surah Al Mulk",
+      "surah_ar": "سورة الملك",
+      "audio_url": ""
+    },
+    {
+      "id": 58,
+      "surah": "Surah Al Qalam",
+      "surah_ar": "سورة القلم",
+      "audio_url": ""
+    },
+    {
+      "id": 59,
+      "surah": "Surah Al Haqqah",
+      "surah_ar": "سورة الحاقة",
+      "audio_url": ""
+    },
+    {
+      "id": 60,
+      "surah": "Surah Al Ma'arij",
+      "surah_ar": "سورة المعارج",
+      "audio_url": ""
+    },
+    {
+      "id": 61,
+      "surah": "Surah Nuh",
+      "surah_ar": "سورة نوح",
+      "audio_url": ""
+    },
+    {
+      "id": 62,
+      "surah": "Surah Al Jinn",
+      "surah_ar": "سورة الجن",
+      "audio_url": ""
+    },
+    {
+      "id": 63,
+      "surah": "Surah Al Muzzammil",
+      "surah_ar": "سورة المزمل",
+      "audio_url": ""
+    },
+    {
+      "id": 64,
+      "surah": "Surah Al Muddaththir",
+      "surah_ar": "سورة المدثر",
+      "audio_url": ""
+    },
+    {
+      "id": 65,
+      "surah": "Surah Al Qiyamah",
+      "surah_ar": "سورة القيامة",
+      "audio_url": ""
+    },
+    {
+      "id": 66,
+      "surah": "Surah Al Insan",
+      "surah_ar": "سورة الإنسان",
+      "audio_url": ""
+    },
+    {
+      "id": 67,
+      "surah": "Surah Al Mursalat",
+      "surah_ar": "سورة المرسلات",
+      "audio_url": ""
+    },
+    {
+      "id": 68,
+      "surah": "Surah An Naba",
+      "surah_ar": "سورة النبأ",
+      "audio_url": ""
+    },
+    {
+      "id": 69,
+      "surah": "Surah An Naziat",
+      "surah_ar": "سورة النازعات",
+      "audio_url": ""
+    },
+    {
+      "id": 70,
+      "surah": "Surah Abasa",
+      "surah_ar": "سورة عبس",
+      "audio_url": ""
+    },
+    {
+      "id": 71,
+      "surah": "Surah At Takwir",
+      "surah_ar": "سورة التكوير",
+      "audio_url": ""
+    },
+    {
+      "id": 72,
+      "surah": "Surah Al Infitar",
+      "surah_ar": "سورة الانفطار",
+      "audio_url": ""
+    },
+    {
+      "id": 73,
+      "surah": "Surah Al Mutaffifin",
+      "surah_ar": "سورة المطففين",
+      "audio_url": ""
+    },
+    {
+      "id": 74,
+      "surah": "Surah Al Inshiqaq",
+      "surah_ar": "سورة الانشقاق",
+      "audio_url": ""
+    },
+    {
+      "id": 75,
+      "surah": "Surah Al Buruj",
+      "surah_ar": "سورة البروج",
+      "audio_url": ""
+    },
+    {
+      "id": 76,
+      "surah": "Surah At Tariq",
+      "surah_ar": "سورة الطارق",
+      "audio_url": ""
+    },
+    {
+      "id": 77,
+      "surah": "Surah Al A'la",
+      "surah_ar": "سورة الأعلى",
+      "audio_url": ""
+    },
+    {
+      "id": 78,
+      "surah": "Surah Al Ghashiyah",
+      "surah_ar": "سورة الغاشية",
+      "audio_url": ""
+    },
+    {
+      "id": 79,
+      "surah": "Surah Al Fajr",
+      "surah_ar": "سورة الفجر",
+      "audio_url": ""
+    },
+    {
+      "id": 80,
+      "surah": "Surah Al Balad",
+      "surah_ar": "سورة البلد",
+      "audio_url": ""
+    },
+    {
+      "id": 81,
+      "surah": "Surah Ash Shams",
+      "surah_ar": "سورة الشمس",
+      "audio_url": ""
+    },
+    {
+      "id": 82,
+      "surah": "Surah Al Lail",
+      "surah_ar": "سورة الليل",
+      "audio_url": ""
+    },
+    {
+      "id": 83,
+      "surah": "Surah Ad Duha",
+      "surah_ar": "سورة الضحى",
+      "audio_url": ""
+    },
+    {
+      "id": 84,
+      "surah": "Surah Ash Sharh",
+      "surah_ar": "سورة الشرح",
+      "audio_url": ""
+    },
+    {
+      "id": 85,
+      "surah": "Surah At Tin",
+      "surah_ar": "سورة التين",
+      "audio_url": ""
+    },
+    {
+      "id": 86,
+      "surah": "Surah Al Alaq",
+      "surah_ar": "سورة العلق",
+      "audio_url": ""
+    },
+    {
+      "id": 87,
+      "surah": "Surah Al Qadr",
+      "surah_ar": "سورة القدر",
+      "audio_url": ""
+    },
+    {
+      "id": 88,
+      "surah": "Surah Al Bayyinah",
+      "surah_ar": "سورة البينة",
+      "audio_url": ""
+    },
+    {
+      "id": 89,
+      "surah": "Surah Az Zalzalah",
+      "surah_ar": "سورة الزلزلة",
+      "audio_url": ""
+    },
+    {
+      "id": 90,
+      "surah": "Surah Al Adiyat",
+      "surah_ar": "سورة العاديات",
+      "audio_url": ""
+    },
+    {
+      "id": 91,
+      "surah": "Surah Al Qari'ah",
+      "surah_ar": "سورة القارعة",
+      "audio_url": ""
+    },
+    {
+      "id": 92,
+      "surah": "Surah At Takathur",
+      "surah_ar": "سورة التكاثر",
+      "audio_url": ""
+    },
+    {
+      "id": 93,
+      "surah": "Surah Al Asr",
+      "surah_ar": "سورة العصر",
+      "audio_url": ""
+    },
+    {
+      "id": 94,
+      "surah": "Surah Al Humazah",
+      "surah_ar": "سورة الهمزة",
+      "audio_url": ""
+    },
+    {
+      "id": 95,
+      "surah": "Surah Al Fil",
+      "surah_ar": "سورة الفيل",
+      "audio_url": ""
+    },
+    {
+      "id": 96,
+      "surah": "Surah Quraish",
+      "surah_ar": "سورة قريش",
+      "audio_url": ""
+    },
+    {
+      "id": 97,
+      "surah": "Surah Al Ma'un",
+      "surah_ar": "سورة الماعون",
+      "audio_url": ""
+    },
+    {
+      "id": 98,
+      "surah": "Surah Al Kawthar",
+      "surah_ar": "سورة الكوثر",
+      "audio_url": ""
+    },
+    {
+      "id": 99,
+      "surah": "Surah Al Kafirun",
+      "surah_ar": "سورة الكافرون",
+      "audio_url": ""
+    },
+    {
+      "id": 100,
+      "surah": "Surah An Nasr",
+      "surah_ar": "سورة النصر",
+      "audio_url": ""
+    },
+    {
+      "id": 101,
+      "surah": "Surah Al Masad",
+      "surah_ar": "سورة المسد",
+      "audio_url": ""
+    },
+    {
+      "id": 102,
+      "surah": "Surah Al Ikhlas",
+      "surah_ar": "سورة الإخلاص",
+      "audio_url": ""
+    },
+    {
+      "id": 103,
+      "surah": "Surah Al Falaq",
+      "surah_ar": "سورة الفلق",
+      "audio_url": ""
+    },
+    {
+      "id": 104,
+      "surah": "Surah An Nas",
+      "surah_ar": "سورة الناس",
+      "audio_url": ""
     }
   ],
   "1447": [
