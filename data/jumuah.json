@@ -19,7 +19,7 @@
         "date": "Jan 9 | 20 Rajab",
         "date_ar": "٩ يناير | ٢٠ رجب",
         "khutbah": {
-          "title": "Incidents on the Pulpit During the Time of the Prophet ﷺ",
+          "title": "Incidents on the Pulpit During the Time of the Prophet",
           "title_ar": "أحداث وقعت على المنبر في عهد النبوة",
           "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-01-09-khutbah.MP3"
         },
@@ -163,7 +163,7 @@
         "date": "March 27 | 8 Shawwal",
         "date_ar": "٢٧ مارس | ٨ شوال",
         "khutbah": {
-          "title": "Among the Commands of the Lord, the Almighty, During Times of War",
+          "title": "Among the Commands of the Lord, During Times of War",
           "title_ar": "من وصايا الرب عزوجل في حال الحرب",
           "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-03-27-khutbah.MP3"
         },
@@ -350,6 +350,122 @@
     ],
     "July": [
       {
+        "date": "3 July | 18 Muharram",
+        "date_ar": "٣ يوليو | ١٨ محرم",
+        "khutbah": {
+          "title": "Events in the Prophet’s Prayer Niche",
+          "title_ar": "أحداث وقعت في محراب رسول الله ﷺ 2",
+          "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-07-03-khutbah.MP3"
+        },
+        "salah": {
+          "title": "Jumu'ah Prayer - Surah Al A'la & Al Ghashiyah",
+          "title_ar": "صلاة الجمعة - سورتيّ الأعلى والغاشية",
+          "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-07-03-salah.MP3"
+        }
+      },
+      {
+        "date": "10 July | 25 Muharram",
+        "date_ar": "١٠ يوليو | ٢٥ محرّم",
+        "khutbah": {
+          "title": "The Importance of Tranquillity and Composure in Prayer",
+          "title_ar": "أهمية الطمأنينة في الصلاة",
+          "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-07-10-khutbah.MP3"
+        },
+        "salah": {
+          "title": "Jumu'ah Prayer - Surah Al A'la & Al Ghashiyah",
+          "title_ar": "صلاة الجمعة - سورتيّ الأعلى والغاشية",
+          "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-07-10-salah.MP3"
+        }
+      },
+      {
+        "date": "17 July | 3 Safar",
+        "date_ar": "١٧ يوليو | ٣ صفر",
+        "khutbah": {
+          "title": "The Trials of the End Times and the Path to Salvation",
+          "title_ar": "فتن آخر الزمان وسبيل النجاة",
+          "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-07-17-khutbah.MP3"
+        },
+        "salah": {
+          "title": "Jumu'ah Prayer - Surah Al A'la & Al Ghashiyah",
+          "title_ar": "صلاة الجمعة - سورتيّ الأعلى والغاشية",
+          "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-07-17-salah.MP3"
+        }
+      },
+      {
+        "date": "24 July | 10 Safar",
+        "date_ar": "٢٤ يوليو | ١٠ صفر",
+        "khutbah": {
+          "title": "Rulings on Travel",
+          "title_ar": "أحكام السفر",
+          "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-07-24-khutbah.MP3"
+        },
+        "salah": {
+          "title": "Jumu'ah Prayer - Surah Al Jumu'ah & Al Munafiqun",
+          "title_ar": "صلاة الجمعة - سورتيّ الجُمعة والمنافقون",
+          "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-07-24-salah.MP3"
+        }
+      },
+      {
+        "date": "30 July | 17 Safar",
+        "date_ar": "٣٠ يوليو | ١٧ صفر",
+        "khutbah": {
+          "title": "Keys to Goodness and Keys to Evil",
+          "title_ar": "مفاتيح للخير مفاتيح للشر",
+          "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-07-31-khutbah.MP3"
+        },
+        "salah": {
+          "title": "Jumu'ah Prayer - Surah Al Asr & Al Ikhlas",
+          "title_ar": "صلاة الجمعة - سورتيّ العصر والاخلاص",
+          "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-07-31-salah.MP3"
+        }
+      }
+    ],
+    "August": [
+      {
+        "date": "7 August | 24 Safar",
+        "date_ar": "٧ أغسطس | ٢٤ صفر",
+        "khutbah": {
+          "title": "Teaching Tawheed by Making Use of Everyday Situations",
+          "title_ar": "تعليم التوحيد باستغلال المواقف",
+          "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-08-07-khutbah.MP3"
+        },
+        "salah": {
+          "title": "Jumu'ah Prayer - Surah Al Kawthar & Al Nasr",
+          "title_ar": "صلاة الجمعة - سورتيّ الكوثر والنصر",
+          "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-08-07-salah.MP3"
+        }
+      },
+      {
+        "date": "14 August | 1 Rabi'ul Awwal",
+        "date_ar": "١٤ أغسطس | ١ ربيع الأول",
+        "khutbah": {
+          "title": "Among the Causes of Entering Paradise",
+          "title_ar": "من أسباب دخول الجنة",
+          "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-08-14-khutbah.MP3"
+        },
+        "salah": {
+          "title": "Jumu'ah Prayer - Ending of Surah Al Baqarah",
+          "title_ar": "صلاة الجمعة - خواتيم سورة البقرة",
+          "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-08-14-salah.MP3"
+        }
+      },
+      {
+        "date": "28 August | 15 Rabi'ul Awwal",
+        "date_ar": "٢٨ أغسطس | ١٥ ربيع الأول",
+        "khutbah": {
+          "title": "Part of the Perfection of Loving the Prophet ﷺ",
+          "title_ar": "من تمام محبة النبي ﷺ",
+          "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-08-28-khutbah.MP3"
+        },
+        "salah": {
+          "title": "Jumu'ah Prayer - Surah Al A'la & Al Ghashiyah",
+          "title_ar": "صلاة الجمعة - سورتي الأعلى والغاشية",
+          "audio_url": "https://archive.org/download/anas-jumuah-2026_20261114/2026-08-28-salah.MP3"
+        }
+      }
+    ],
+    "September": [
+      {
         "date": "",
         "date_ar": "",
         "khutbah": {
@@ -364,8 +480,6 @@
         }
       }
     ],
-    "August": [],
-    "September": [],
     "October": [],
     "November": [],
     "December": []

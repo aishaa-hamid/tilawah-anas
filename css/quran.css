@@ -482,7 +482,8 @@ footer p {
 
   /* Arabic Surah Name Scaling */
   .surah-name-ar {
-    font-size: 32px;
+    font-family: var(--font-surahName);
+    font-size: 35px !important;
   }
 
   /* Audio Player Height */
